@@ -21,6 +21,7 @@ that lets you check that claim on your own machine.
 | [leaforder](https://github.com/fairmarklabs/leaforder) | Exact optimal leaf ordering for hierarchical clustering trees: a drop-in for `scipy.cluster.hierarchy.optimal_leaf_ordering`. |
 | [surekde](https://github.com/fairmarklabs/surekde) | Kernel density estimation whose stated error bound holds at any distance from the data, with scikit-learn's normalisation. |
 | [docxcell](https://github.com/fairmarklabs/docxcell) | python-docx's `table.cell(r, c)`, `row_cells` and `column_cells` with the same results, without rebuilding the whole table's cell list on every call. |
+| [xlmerge](https://github.com/fairmarklabs/xlmerge) | openpyxl's cell merging without the scan over every merged range on each merge, with the same results. |
 | [pauli_tables](https://github.com/fairmarklabs/pauli_tables) | Exact first-order Trotter commutator sums, anticommuting pair counts and per-term degrees for long lists of low-weight Pauli strings. |
 | [tm_screen](https://github.com/fairmarklabs/tm_screen) | A low-resolution screen for cryo-EM 2-D template matching: the exact full-resolution score is computed only where the screen passes. |
 
